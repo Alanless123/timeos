@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@layer base {
+  html, body {
+    @apply bg-slate-950 text-white;
+  }
+}
+
+/* helper to pause marquee on hover */
+.pause:hover {
+  animation-play-state: paused;
+}
+
+/* small utility for gradient text animation fallback */
+.animate-gradient-x {
+  background-size: 200% 200%;
+  animation: gradient-x 15s ease infinite;
+}
